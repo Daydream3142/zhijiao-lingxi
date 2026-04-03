@@ -1,0 +1,94 @@
+[project]
+name = "zhijiao-lingxi"
+version = "0.1.0"
+description = "Multi-Agent AI-assisted lesson preparation system for higher education"
+requires-python = ">=3.12,<3.13"
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+# Web framework
+fastapi = "^0.115.0"
+uvicorn = { version = "^0.34.0", extras = ["standard"] }
+pydantic-settings = "^2.7.0"
+# Agent framework
+langchain = "^0.3.0"
+langchain-openai = "^0.3.0"
+langgraph = "^0.3.0"
+# RAG
+llama-index = "^0.12.0"
+chromadb = "^0.6.0"
+# Database
+sqlalchemy = { version = "^2.0.0", extras = ["asyncio"] }
+asyncmy = "^0.2.9"
+motor = "^3.6.0"
+neo4j = "^5.27.0"
+redis = "^5.2.0"
+# Auth
+python-jose = { version = "^3.3.0", extras = ["cryptography"] }
+passlib = { version = "^1.7.4", extras = ["bcrypt"] }
+# HTTP client
+httpx = "^0.28.0"
+apscheduler = "^3.10"
+openpyxl = "^3.1"
+pymupdf = "^1.24"
+python-docx = "^1.1"
+python-pptx = "^0.6"
+python-multipart = "^0.0.22"
+sentence-transformers = "^5.2.3"
+jieba = "^0.42.1"
+tavily-python = "^0.5.0"
+rank-bm25 = "^0.2.2"
+mcp = {version = ">=1.8", extras = ["cli"]}
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+pytest-asyncio = "^0.25.0"
+ruff = "^0.9.0"
+mypy = "^1.14.0"
+pytest-cov = "^7.0.0"
+numpy = "^2.4.3"
+
+
+[[tool.poetry.source]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple/"
+priority = "primary"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "N",   # pep8-naming
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "ASYNC", # flake8-async
+]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["src"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

@@ -1,0 +1,84 @@
+{
+  "eval_type": "analytics",
+  "timestamp": "2026-03-24T14:33:03.616375+00:00",
+  "config": {
+    "queries": 5
+  },
+  "num_cases": 5,
+  "num_ok": 5,
+  "num_error": 0,
+  "overall": {
+    "avg_steps": 2.2,
+    "within_budget_rate": 1.0,
+    "target_avg_steps": 5,
+    "pass": true
+  },
+  "cases": [
+    {
+      "case_id": "analytics_1",
+      "status": "ok",
+      "query": "为什么这个班最近成绩下滑",
+      "plan": [
+        "aggregate_scores",
+        "trend_analysis",
+        "analyze_behavior"
+      ],
+      "step_count": 3,
+      "expected_max_steps": 3,
+      "within_budget": true,
+      "reasoning": "教师询问班级整体成绩下滑原因，需要先聚合成绩数据（aggregate_scores）获取整体表现，然后进行趋势分析（trend_analysis）确认下滑趋势和时间点，最后结合行为分析（analyze_behavior）从学习参与度等角度探究可能原因。"
+    },
+    {
+      "case_id": "analytics_2",
+      "status": "ok",
+      "query": "张三最近表现怎么样",
+      "plan": [
+        "individual_analysis"
+      ],
+      "step_count": 1,
+      "expected_max_steps": 2,
+      "within_budget": true,
+      "reasoning": "教师询问特定学生（张三）的近期表现，这属于针对单个学生的多维分析，individual_analysis 步骤专门用于此目的。"
+    },
+    {
+      "case_id": "analytics_3",
+      "status": "ok",
+      "query": "给我看完整的学情报告",
+      "plan": [
+        "aggregate_scores",
+        "analyze_behavior",
+        "compare_progress",
+        "identify_weak_points",
+        "per_lecture_mastery"
+      ],
+      "step_count": 5,
+      "expected_max_steps": 7,
+      "within_budget": true,
+      "reasoning": "用户请求完整报告，执行所有默认步骤"
+    },
+    {
+      "case_id": "analytics_4",
+      "status": "ok",
+      "query": "哪些知识点掌握最差",
+      "plan": [
+        "identify_weak_points"
+      ],
+      "step_count": 1,
+      "expected_max_steps": 2,
+      "within_budget": true,
+      "reasoning": "教师直接询问哪些知识点掌握最差，这对应识别得分率低于0.6的薄弱知识点，因此只需执行identify_weak_points步骤。"
+    },
+    {
+      "case_id": "analytics_5",
+      "status": "ok",
+      "query": "学生参与度怎么样",
+      "plan": [
+        "analyze_behavior"
+      ],
+      "step_count": 1,
+      "expected_max_steps": 2,
+      "within_budget": true,
+      "reasoning": "教师询问的是'学生参与度'，这直接对应'行为分析'步骤，该步骤从MongoDB获取学习行为日志和参与度数据。"
+    }
+  ]
+}

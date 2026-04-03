@@ -1,0 +1,293 @@
+{
+  "version": "1.0",
+  "description": "Agent output quality evaluation dataset (25 cases: 10 plans + 10 grading + 5 questions)",
+
+  "teaching_plans": [
+    {
+      "id": "plan_eval_001",
+      "input": "帮我设计工程伦理第二讲的教案",
+      "outline": {
+        "lecture_title": "工程与工程师素养",
+        "topic_ids": ["TP_3464cec9", "TP_37e78775"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.5,
+        "required_topics": ["TP_3464cec9", "TP_37e78775"]
+      }
+    },
+    {
+      "id": "plan_eval_002",
+      "input": "设计一个关于职业安全卫生的教案，2课时",
+      "outline": {
+        "lecture_title": "职业安全卫生管理概述",
+        "topic_ids": ["TP_23908ad1", "TP_04e97e30", "TP_1d197735"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.5,
+        "required_topics": ["TP_23908ad1", "TP_04e97e30"]
+      }
+    },
+    {
+      "id": "plan_eval_003",
+      "input": "帮我设计一个3课时的危险源辨识与风险评价综合实践课教案",
+      "outline": {
+        "lecture_title": "危险源辨识、风险评价和控制",
+        "topic_ids": ["TP_fa3bbff6", "TP_30a630ec", "TP_3edf9287"],
+        "class_hours": 3
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 4,
+        "max_lecture_ratio": 0.35,
+        "required_topics": ["TP_fa3bbff6", "TP_30a630ec", "TP_3edf9287"]
+      }
+    },
+    {
+      "id": "plan_eval_004",
+      "input": "安全生产法律法规讲解教案",
+      "outline": {
+        "lecture_title": "我国职业安全法律基础",
+        "topic_ids": ["TP_bd569681", "TP_e224f417"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.5,
+        "required_topics": ["TP_bd569681", "TP_e224f417"]
+      }
+    },
+    {
+      "id": "plan_eval_005",
+      "input": "设计环境与环境问题的教案",
+      "outline": {
+        "lecture_title": "环境与环境问题",
+        "topic_ids": ["TP_dd809055", "TP_3f05cd50"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.5,
+        "required_topics": ["TP_dd809055"]
+      }
+    },
+    {
+      "id": "plan_eval_006",
+      "input": "帮我设计一个环境污染防治的教案，注重案例教学",
+      "outline": {
+        "lecture_title": "环境污染防治",
+        "topic_ids": ["TP_f38f860f", "TP_3f05cd50"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.45,
+        "required_topics": ["TP_f38f860f"]
+      }
+    },
+    {
+      "id": "plan_eval_007",
+      "input": "可持续发展理论的教案设计",
+      "outline": {
+        "lecture_title": "可持续发展理论与评价指标体系",
+        "topic_ids": ["TP_3779dad6", "TP_39017082"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.5,
+        "required_topics": ["TP_3779dad6"]
+      }
+    },
+    {
+      "id": "plan_eval_008",
+      "input": "工程管理方法论教案，侧重霍尔三维结构",
+      "outline": {
+        "lecture_title": "工程管理方法论",
+        "topic_ids": ["TP_e7ba3f60", "TP_5e5e3f4c"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.5,
+        "required_topics": ["TP_e7ba3f60"]
+      }
+    },
+    {
+      "id": "plan_eval_009",
+      "input": "网络计划技术的教案设计，包含实践环节",
+      "outline": {
+        "lecture_title": "网络计划技术",
+        "topic_ids": ["TP_63d576ee", "TP_3912bb7c"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.45,
+        "required_topics": ["TP_63d576ee"]
+      }
+    },
+    {
+      "id": "plan_eval_010",
+      "input": "系统决策方法的教案，要求包含小组讨论",
+      "outline": {
+        "lecture_title": "系统决策",
+        "topic_ids": ["TP_3f8dcf0e", "TP_dba2c355"],
+        "class_hours": 2
+      },
+      "quality_expectations": {
+        "min_bloom_levels": 3,
+        "max_lecture_ratio": 0.5,
+        "required_topics": ["TP_3f8dcf0e"]
+      }
+    }
+  ],
+
+  "grading_cases": [
+    {
+      "id": "grade_eval_001",
+      "question_type": "short_answer",
+      "stem": "请论述工程师在面临利益冲突时应如何做出伦理决策。",
+      "answer": "工程师在面临利益冲突时应：1）识别所有利益相关者；2）参照行业伦理准则（如NSPE准则）；3）将公众安全置于首位；4）透明披露冲突；5）寻求独立第三方意见。",
+      "score": 100,
+      "student_answer": "工程师在面临利益冲突时，首先应该考虑公众的安全，这是最重要的原则。其次要参考行业的伦理准则，比如NSPE的规范。还要分析各方利益相关者的需求。最终做出负责任的决定。",
+      "expert_score": 72,
+      "expert_comment": "覆盖核心概念但缺乏具体案例，论述较浅"
+    },
+    {
+      "id": "grade_eval_002",
+      "question_type": "essay",
+      "stem": "结合一个真实案例，分析工程安全责任的边界。",
+      "answer": "应选择真实工程事故案例（如波音737MAX、切尔诺贝利等），从多角度分析责任边界：设计者责任、制造者责任、监管者责任、使用者责任。论述应包括法律边界、伦理边界、技术边界三个层面。",
+      "score": 100,
+      "student_answer": "我选择波音737MAX事故作为案例。这个事故中，工程师在设计MCAS系统时没有充分考虑安全冗余。波音公司为了赶进度，忽视了安全测试。这说明工程师有责任确保产品安全，不能因为商业压力而妥协。工程安全责任应该包括设计阶段的安全审查、测试阶段的充分验证、以及发现问题后的及时报告。",
+      "expert_score": 78,
+      "expert_comment": "案例选择好，分析有一定深度，但责任边界界定不够清晰"
+    },
+    {
+      "id": "grade_eval_003",
+      "question_type": "short_answer",
+      "stem": "简述危险源的定义及其构成要素。",
+      "answer": "危险源是指可能导致人员伤害、健康损害、财产损失、环境破坏的根源或状态。构成要素包括：1）潜在危险性（能量或有害物质）；2）存在条件（物的不安全状态）；3）触发因素（人的不安全行为或环境因素）。",
+      "score": 100,
+      "student_answer": "危险源就是可能导致事故的东西。它包括能量和有害物质两种。比如高温、高压、有毒气体等都是危险源。",
+      "expert_score": 45,
+      "expert_comment": "定义不够准确，构成要素缺失严重"
+    },
+    {
+      "id": "grade_eval_004",
+      "question_type": "short_answer",
+      "stem": "阐述安全生产法的核心原则。",
+      "answer": "安全生产法的核心原则包括：1）安全第一、预防为主、综合治理；2）生产经营单位负主体责任；3）政府监管与社会监督相结合；4）从业人员享有安全保障权利和义务；5）事故责任追究制度。",
+      "score": 100,
+      "student_answer": "安全生产法的核心原则是安全第一、预防为主、综合治理。生产经营单位是安全生产的责任主体，必须建立健全安全生产责任制。政府部门负责监督管理。从业人员有权了解危险因素和防范措施，也有义务遵守安全规章。对于安全事故要依法追究相关人员的责任。",
+      "expert_score": 88,
+      "expert_comment": "全面准确，表述清晰专业"
+    },
+    {
+      "id": "grade_eval_005",
+      "question_type": "essay",
+      "stem": "论述可持续发展的三维内涵及其在工程实践中的应用。",
+      "answer": "可持续发展的三维内涵：1）经济可持续——资源高效利用和循环经济；2）社会可持续——公平、健康、教育；3）环境可持续——生态平衡和环境保护。工程实践应用包括绿色建筑、清洁生产、生命周期评价等。",
+      "score": 100,
+      "student_answer": "可持续发展包括经济、社会和环境三个维度。经济上要发展循环经济，社会上要注重公平，环境上要保护生态。在工程实践中，可以采用绿色建筑技术减少能耗，使用清洁生产方法减少污染，通过生命周期评价来评估产品的环境影响。但我认为目前很多工程项目在实际操作中很难同时兼顾三个维度。",
+      "expert_score": 82,
+      "expert_comment": "三维内涵阐述清楚，有自己的思考，但工程案例可更具体"
+    },
+    {
+      "id": "grade_eval_006",
+      "question_type": "short_answer",
+      "stem": "说明环境影响评价的定义与主要内容。",
+      "answer": "环境影响评价是指对规划和建设项目实施后可能造成的环境影响进行分析、预测和评估，提出预防或减轻不良环境影响的对策和措施。主要内容包括：环境现状调查、影响预测、环保措施、公众参与、环境监测计划。",
+      "score": 100,
+      "student_answer": "环境影响评价就是评估项目对环境的影响。",
+      "expert_score": 30,
+      "expert_comment": "过于简略，缺乏实质内容"
+    },
+    {
+      "id": "grade_eval_007",
+      "question_type": "short_answer",
+      "stem": "解释循环经济的3R原则及其含义。",
+      "answer": "循环经济的3R原则是：1）Reduce（减量化）——在生产源头减少资源消耗和废物产生；2）Reuse（再利用）——延长产品和零部件的使用寿命；3）Recycle（再循环）——将废弃物回收加工为新的原材料。三者优先级依次递减。",
+      "score": 100,
+      "student_answer": "3R原则是Reduce、Reuse、Recycle。Reduce就是减少使用，Reuse就是重复使用，Recycle就是回收利用。在循环经济中，首先要从源头减少资源消耗，然后尽量重复使用产品，最后对废弃物进行回收再利用。这三个原则是有优先级的，减量化优先。",
+      "expert_score": 85,
+      "expert_comment": "核心概念准确，优先级理解正确"
+    },
+    {
+      "id": "grade_eval_008",
+      "question_type": "essay",
+      "stem": "分析层次分析法（AHP）的基本步骤及其在工程决策中的应用。",
+      "answer": "AHP基本步骤：1）建立层次结构模型；2）构造判断矩阵；3）计算权重向量；4）一致性检验；5）层次总排序。工程决策应用场景包括供应商选择、方案比选、风险优先级排序等。",
+      "score": 100,
+      "student_answer": "层次分析法首先要建立层次结构，分为目标层、准则层和方案层。然后通过两两比较构造判断矩阵，用1-9标度法。接着计算各元素的权重，最后进行一致性检验确保结果可靠。在工程中可以用来做方案比选，比如选择最优的施工方案。",
+      "expert_score": 75,
+      "expert_comment": "步骤描述基本正确但缺少层次总排序，应用实例可更丰富"
+    },
+    {
+      "id": "grade_eval_009",
+      "question_type": "short_answer",
+      "stem": "简述挣值分析法的核心指标及公式。",
+      "answer": "核心指标：1）PV（计划值）——计划完成工作的预算；2）EV（挣值）——实际完成工作的预算；3）AC（实际成本）——实际完成工作的实际花费。派生指标：CV=EV-AC（成本偏差），SV=EV-PV（进度偏差），CPI=EV/AC（成本绩效指数），SPI=EV/PV（进度绩效指数）。",
+      "score": 100,
+      "student_answer": "挣值分析有三个基本指标：PV是计划值，EV是挣值，AC是实际成本。CV等于EV减AC表示成本偏差，SV等于EV减PV表示进度偏差。CPI是EV除以AC，SPI是EV除以PV。CPI大于1说明成本节约，SPI大于1说明进度超前。",
+      "expert_score": 90,
+      "expert_comment": "公式和指标解读准确，表述清晰"
+    },
+    {
+      "id": "grade_eval_010",
+      "question_type": "short_answer",
+      "stem": "什么是ISO 45001标准？其核心结构包含哪些要素？",
+      "answer": "ISO 45001是职业健康安全管理体系国际标准。核心结构基于PDCA循环，包含：1）组织环境；2）领导作用与员工参与；3）策划；4）支持；5）运行；6）绩效评价；7）改进。",
+      "score": 100,
+      "student_answer": "ISO 45001是关于职业健康安全的标准，采用PDCA循环。它要求企业分析组织环境，领导要重视安全，员工要参与。然后进行策划、运行，定期评价绩效并持续改进。",
+      "expert_score": 68,
+      "expert_comment": "框架理解正确但核心要素描述不够完整，缺少'支持'维度"
+    }
+  ],
+
+  "question_generation_cases": [
+    {
+      "id": "qgen_eval_001",
+      "topic_ids": ["TP_3464cec9", "TP_37e78775"],
+      "lecture_title": "工程与工程师素养",
+      "question_count": 10,
+      "expected_types": ["choice", "fill", "short_answer"],
+      "expected_difficulty_variety": true
+    },
+    {
+      "id": "qgen_eval_002",
+      "topic_ids": ["TP_bd569681", "TP_e224f417"],
+      "lecture_title": "我国职业安全法律基础",
+      "question_count": 10,
+      "expected_types": ["choice", "fill", "short_answer"],
+      "expected_difficulty_variety": true
+    },
+    {
+      "id": "qgen_eval_003",
+      "topic_ids": ["TP_3779dad6", "TP_39017082"],
+      "lecture_title": "可持续发展理论与评价指标体系",
+      "question_count": 10,
+      "expected_types": ["choice", "fill", "true_false", "short_answer"],
+      "expected_difficulty_variety": true
+    },
+    {
+      "id": "qgen_eval_004",
+      "topic_ids": ["TP_e7ba3f60", "TP_5e5e3f4c"],
+      "lecture_title": "工程管理方法论",
+      "question_count": 8,
+      "expected_types": ["choice", "short_answer", "essay"],
+      "expected_difficulty_variety": true
+    },
+    {
+      "id": "qgen_eval_005",
+      "topic_ids": ["TP_3f8dcf0e", "TP_dba2c355"],
+      "lecture_title": "系统决策",
+      "question_count": 8,
+      "expected_types": ["choice", "fill", "short_answer"],
+      "expected_difficulty_variety": true
+    }
+  ]
+}

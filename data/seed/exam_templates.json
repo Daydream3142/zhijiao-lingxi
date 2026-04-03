@@ -1,0 +1,46 @@
+[
+  {
+    "template_id": "TPL_QUIZ",
+    "name": "随堂测验",
+    "description": "课堂即时检测，快速了解学生掌握情况",
+    "question_types": {"choice": 5, "fill": 3, "true_false": 2},
+    "difficulty": {"easy": 0.4, "medium": 0.4, "hard": 0.2},
+    "cognitive": {"remember": 0.3, "understand": 0.4, "apply": 0.2, "analyze": 0.1, "evaluate": 0.0, "create": 0.0},
+    "total_score": 50,
+    "time_limit_minutes": 15,
+    "knowledge_coverage": "balanced"
+  },
+  {
+    "template_id": "TPL_HOMEWORK",
+    "name": "章节作业",
+    "description": "章节学习后的综合练习，涵盖多种题型",
+    "question_types": {"choice": 8, "fill": 5, "true_false": 5, "short_answer": 2},
+    "difficulty": {"easy": 0.3, "medium": 0.5, "hard": 0.2},
+    "cognitive": {"remember": 0.2, "understand": 0.3, "apply": 0.3, "analyze": 0.15, "evaluate": 0.05, "create": 0.0},
+    "total_score": 100,
+    "time_limit_minutes": 45,
+    "knowledge_coverage": "balanced"
+  },
+  {
+    "template_id": "TPL_MIDTERM",
+    "name": "期中考试",
+    "description": "期中综合测评，覆盖前半学期核心知识点",
+    "question_types": {"choice": 15, "fill": 10, "true_false": 10, "short_answer": 3},
+    "difficulty": {"easy": 0.2, "medium": 0.5, "hard": 0.3},
+    "cognitive": {"remember": 0.15, "understand": 0.25, "apply": 0.30, "analyze": 0.20, "evaluate": 0.10, "create": 0.0},
+    "total_score": 100,
+    "time_limit_minutes": 90,
+    "knowledge_coverage": "balanced"
+  },
+  {
+    "template_id": "TPL_FINAL",
+    "name": "期末考试",
+    "description": "学期末综合考试，全面评估学生学习成果",
+    "question_types": {"choice": 20, "fill": 10, "true_false": 10, "short_answer": 3, "essay": 2},
+    "difficulty": {"easy": 0.2, "medium": 0.45, "hard": 0.35},
+    "cognitive": {"remember": 0.10, "understand": 0.20, "apply": 0.30, "analyze": 0.25, "evaluate": 0.10, "create": 0.05},
+    "total_score": 100,
+    "time_limit_minutes": 120,
+    "knowledge_coverage": "balanced"
+  }
+]

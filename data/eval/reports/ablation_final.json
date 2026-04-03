@@ -1,0 +1,2301 @@
+{
+  "timestamp": "2026-03-24T07:50:17.123024+00:00",
+  "top_k": 10,
+  "num_cases": 30,
+  "comparison": [
+    {
+      "config": "v0_baseline",
+      "recall": 0.6556,
+      "precision": 0.4606,
+      "mrr": 0.9556,
+      "ndcg_at_5": 0.9476,
+      "keyword_recall": 0.6472,
+      "semantic_recall": 0.0805,
+      "combined_recall": 0.6556,
+      "factual_recall": 0.5333,
+      "factual_precision": 0.3272,
+      "factual_mrr": 0.9333,
+      "factual_ndcg_at_5": 0.9191,
+      "factual_keyword_recall": 0.5333,
+      "factual_semantic_recall": 0.1,
+      "factual_combined_recall": 0.5333,
+      "conceptual_recall": 0.6875,
+      "conceptual_precision": 0.293,
+      "conceptual_mrr": 1.0,
+      "conceptual_ndcg_at_5": 0.9712,
+      "conceptual_keyword_recall": 0.6562,
+      "conceptual_semantic_recall": 0.1458,
+      "conceptual_combined_recall": 0.6875,
+      "precise_term_recall": 0.6667,
+      "precise_term_precision": 0.3667,
+      "precise_term_mrr": 0.8889,
+      "precise_term_ndcg_at_5": 0.9113,
+      "precise_term_keyword_recall": 0.6667,
+      "precise_term_semantic_recall": 0.0,
+      "precise_term_combined_recall": 0.6667,
+      "vague_recall": 0.8056,
+      "vague_precision": 1.0,
+      "vague_mrr": 1.0,
+      "vague_ndcg_at_5": 1.0,
+      "vague_keyword_recall": 0.8056,
+      "vague_semantic_recall": 0.0417,
+      "vague_combined_recall": 0.8056
+    },
+    {
+      "config": "v1_hybrid",
+      "recall": 0.5889,
+      "precision": 0.4394,
+      "mrr": 0.9278,
+      "ndcg_at_5": 0.915,
+      "keyword_recall": 0.5806,
+      "semantic_recall": 0.0805,
+      "combined_recall": 0.5889,
+      "factual_recall": 0.5333,
+      "factual_precision": 0.3272,
+      "factual_mrr": 0.9333,
+      "factual_ndcg_at_5": 0.9191,
+      "factual_keyword_recall": 0.5333,
+      "factual_semantic_recall": 0.1,
+      "factual_combined_recall": 0.5333,
+      "conceptual_recall": 0.6875,
+      "conceptual_precision": 0.293,
+      "conceptual_mrr": 1.0,
+      "conceptual_ndcg_at_5": 0.9712,
+      "conceptual_keyword_recall": 0.6562,
+      "conceptual_semantic_recall": 0.1458,
+      "conceptual_combined_recall": 0.6875,
+      "precise_term_recall": 0.3333,
+      "precise_term_precision": 0.2611,
+      "precise_term_mrr": 0.75,
+      "precise_term_ndcg_at_5": 0.7484,
+      "precise_term_keyword_recall": 0.3333,
+      "precise_term_semantic_recall": 0.0,
+      "precise_term_combined_recall": 0.3333,
+      "vague_recall": 0.8056,
+      "vague_precision": 1.0,
+      "vague_mrr": 1.0,
+      "vague_ndcg_at_5": 1.0,
+      "vague_keyword_recall": 0.8056,
+      "vague_semantic_recall": 0.0417,
+      "vague_combined_recall": 0.8056
+    },
+    {
+      "config": "v2_rerank",
+      "recall": 0.5889,
+      "precision": 0.4394,
+      "mrr": 0.875,
+      "ndcg_at_5": 0.8777,
+      "keyword_recall": 0.5806,
+      "semantic_recall": 0.0805,
+      "combined_recall": 0.5889,
+      "factual_recall": 0.5333,
+      "factual_precision": 0.3272,
+      "factual_mrr": 0.875,
+      "factual_ndcg_at_5": 0.8981,
+      "factual_keyword_recall": 0.5333,
+      "factual_semantic_recall": 0.1,
+      "factual_combined_recall": 0.5333,
+      "conceptual_recall": 0.6875,
+      "conceptual_precision": 0.293,
+      "conceptual_mrr": 1.0,
+      "conceptual_ndcg_at_5": 0.9813,
+      "conceptual_keyword_recall": 0.6562,
+      "conceptual_semantic_recall": 0.1458,
+      "conceptual_combined_recall": 0.6875,
+      "precise_term_recall": 0.3333,
+      "precise_term_precision": 0.2611,
+      "precise_term_mrr": 0.5833,
+      "precise_term_ndcg_at_5": 0.5833,
+      "precise_term_keyword_recall": 0.3333,
+      "precise_term_semantic_recall": 0.0,
+      "precise_term_combined_recall": 0.3333,
+      "vague_recall": 0.8056,
+      "vague_precision": 1.0,
+      "vague_mrr": 1.0,
+      "vague_ndcg_at_5": 1.0,
+      "vague_keyword_recall": 0.8056,
+      "vague_semantic_recall": 0.0417,
+      "vague_combined_recall": 0.8056
+    },
+    {
+      "config": "v3_rewrite",
+      "recall": 0.5889,
+      "precision": 0.4394,
+      "mrr": 0.875,
+      "ndcg_at_5": 0.8804,
+      "keyword_recall": 0.5806,
+      "semantic_recall": 0.0805,
+      "combined_recall": 0.5889,
+      "factual_recall": 0.5333,
+      "factual_precision": 0.3272,
+      "factual_mrr": 0.875,
+      "factual_ndcg_at_5": 0.9062,
+      "factual_keyword_recall": 0.5333,
+      "factual_semantic_recall": 0.1,
+      "factual_combined_recall": 0.5333,
+      "conceptual_recall": 0.6875,
+      "conceptual_precision": 0.293,
+      "conceptual_mrr": 1.0,
+      "conceptual_ndcg_at_5": 0.9813,
+      "conceptual_keyword_recall": 0.6562,
+      "conceptual_semantic_recall": 0.1458,
+      "conceptual_combined_recall": 0.6875,
+      "precise_term_recall": 0.3333,
+      "precise_term_precision": 0.2611,
+      "precise_term_mrr": 0.5833,
+      "precise_term_ndcg_at_5": 0.5833,
+      "precise_term_keyword_recall": 0.3333,
+      "precise_term_semantic_recall": 0.0,
+      "precise_term_combined_recall": 0.3333,
+      "vague_recall": 0.8056,
+      "vague_precision": 1.0,
+      "vague_mrr": 1.0,
+      "vague_ndcg_at_5": 1.0,
+      "vague_keyword_recall": 0.8056,
+      "vague_semantic_recall": 0.0417,
+      "vague_combined_recall": 0.8056
+    }
+  ],
+  "detailed_reports": {
+    "v0_baseline": {
+      "config": "v0_baseline",
+      "timestamp": "2026-03-24T07:48:50.114972+00:00",
+      "top_k": 10,
+      "num_cases": 30,
+      "overall": {
+        "recall": 0.6556,
+        "precision": 0.4606,
+        "mrr": 0.9556,
+        "ndcg_at_5": 0.9476,
+        "keyword_recall": 0.6472,
+        "semantic_recall": 0.0805,
+        "combined_recall": 0.6556
+      },
+      "per_category": {
+        "factual": {
+          "recall": 0.5333,
+          "precision": 0.3272,
+          "mrr": 0.9333,
+          "ndcg_at_5": 0.9191,
+          "keyword_recall": 0.5333,
+          "semantic_recall": 0.1,
+          "combined_recall": 0.5333
+        },
+        "conceptual": {
+          "recall": 0.6875,
+          "precision": 0.293,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.9712,
+          "keyword_recall": 0.6562,
+          "semantic_recall": 0.1458,
+          "combined_recall": 0.6875
+        },
+        "precise_term": {
+          "recall": 0.6667,
+          "precision": 0.3667,
+          "mrr": 0.8889,
+          "ndcg_at_5": 0.9113,
+          "keyword_recall": 0.6667,
+          "semantic_recall": 0.0,
+          "combined_recall": 0.6667
+        },
+        "vague": {
+          "recall": 0.8056,
+          "precision": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "keyword_recall": 0.8056,
+          "semantic_recall": 0.0417,
+          "combined_recall": 0.8056
+        }
+      },
+      "cases": [
+        {
+          "case_id": "F01",
+          "query": "什么是工程伦理？工程伦理的核心内涵是什么？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.9197,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F02",
+          "query": "工程师的职业素养包含哪些方面？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.3333,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "F03",
+          "query": "工程师在项目中如何进行风险管理？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.25,
+            "mrr": 0.3333,
+            "ndcg_at_5": 0.5,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "F04",
+          "query": "工程项目管理的基本流程是什么？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F05",
+          "query": "工程师如何处理利益冲突？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "F06",
+          "query": "工程安全的基本原则有哪些？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 2,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "F07",
+          "query": "工程师的终身学习包括哪些内容？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.3,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8855,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "F08",
+          "query": "什么是可持续发展理念？工程师如何践行？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.6,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8855,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F09",
+          "query": "工程师的社会责任体现在哪些方面？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F10",
+          "query": "工程质量管理的核心要素是什么？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 5,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C01",
+          "query": "工程伦理与普通伦理有什么区别和联系？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.5,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C02",
+          "query": "职业道德和个人道德之间存在怎样的关系？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C03",
+          "query": "如何理解工程师的双重身份——技术专家和社会公民？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8503,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C04",
+          "query": "工程创新与工程伦理之间的关系是什么？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.5,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.5,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.5
+          }
+        },
+        {
+          "case_id": "C05",
+          "query": "功利主义和义务论在工程决策中的应用有何不同？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.1111,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C06",
+          "query": "为什么工程师需要具备跨学科的知识和视野？",
+          "category": "conceptual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.9197,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C07",
+          "query": "工程安全与经济效益之间如何平衡？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 3,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6667,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C08",
+          "query": "团队合作能力对工程师职业发展有什么影响？",
+          "category": "conceptual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.3333,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "P01",
+          "query": "华盛顿协议对工程教育有什么要求？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.9675,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "P02",
+          "query": "工程师的伦理准则和行为准则有哪些？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "P03",
+          "query": "ISO 9001质量管理体系的基本要求是什么？",
+          "category": "precise_term",
+          "difficulty": "medium",
+          "num_results": 3,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "P04",
+          "query": "ABET认证对工程教育有什么要求？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "P05",
+          "query": "PDCA循环在工程质量管理中如何应用？",
+          "category": "precise_term",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "P06",
+          "query": "《中华人民共和国工程师法》的主要规定有哪些？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2,
+            "mrr": 0.3333,
+            "ndcg_at_5": 0.5,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "V01",
+          "query": "工程师日常工作中应该注意什么？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 6,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "V02",
+          "query": "如何成为一名优秀的工程师？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 8,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "V03",
+          "query": "工程师面临的挑战有哪些？",
+          "category": "vague",
+          "difficulty": "medium",
+          "num_results": 6,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "V04",
+          "query": "工程这个行业的前景怎么样？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.75,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.75
+          }
+        },
+        {
+          "case_id": "V05",
+          "query": "学习工程师职业素养课程有什么意义？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 7,
+          "metrics": {
+            "recall": 0.75,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.25,
+            "combined_recall": 0.75
+          }
+        },
+        {
+          "case_id": "V06",
+          "query": "工程师和科学家有什么不同？",
+          "category": "vague",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        }
+      ]
+    },
+    "v1_hybrid": {
+      "config": "v1_hybrid",
+      "timestamp": "2026-03-24T07:48:55.629794+00:00",
+      "top_k": 10,
+      "num_cases": 30,
+      "overall": {
+        "recall": 0.5889,
+        "precision": 0.4394,
+        "mrr": 0.9278,
+        "ndcg_at_5": 0.915,
+        "keyword_recall": 0.5806,
+        "semantic_recall": 0.0805,
+        "combined_recall": 0.5889
+      },
+      "per_category": {
+        "factual": {
+          "recall": 0.5333,
+          "precision": 0.3272,
+          "mrr": 0.9333,
+          "ndcg_at_5": 0.9191,
+          "keyword_recall": 0.5333,
+          "semantic_recall": 0.1,
+          "combined_recall": 0.5333
+        },
+        "conceptual": {
+          "recall": 0.6875,
+          "precision": 0.293,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.9712,
+          "keyword_recall": 0.6562,
+          "semantic_recall": 0.1458,
+          "combined_recall": 0.6875
+        },
+        "precise_term": {
+          "recall": 0.3333,
+          "precision": 0.2611,
+          "mrr": 0.75,
+          "ndcg_at_5": 0.7484,
+          "keyword_recall": 0.3333,
+          "semantic_recall": 0.0,
+          "combined_recall": 0.3333
+        },
+        "vague": {
+          "recall": 0.8056,
+          "precision": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "keyword_recall": 0.8056,
+          "semantic_recall": 0.0417,
+          "combined_recall": 0.8056
+        }
+      },
+      "cases": [
+        {
+          "case_id": "F01",
+          "query": "什么是工程伦理？工程伦理的核心内涵是什么？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.9197,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F02",
+          "query": "工程师的职业素养包含哪些方面？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.3333,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "F03",
+          "query": "工程师在项目中如何进行风险管理？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.25,
+            "mrr": 0.3333,
+            "ndcg_at_5": 0.5,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "F04",
+          "query": "工程项目管理的基本流程是什么？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F05",
+          "query": "工程师如何处理利益冲突？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "F06",
+          "query": "工程安全的基本原则有哪些？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 2,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "F07",
+          "query": "工程师的终身学习包括哪些内容？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.3,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8855,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "F08",
+          "query": "什么是可持续发展理念？工程师如何践行？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.6,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8855,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F09",
+          "query": "工程师的社会责任体现在哪些方面？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F10",
+          "query": "工程质量管理的核心要素是什么？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 5,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C01",
+          "query": "工程伦理与普通伦理有什么区别和联系？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.5,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C02",
+          "query": "职业道德和个人道德之间存在怎样的关系？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C03",
+          "query": "如何理解工程师的双重身份——技术专家和社会公民？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8503,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C04",
+          "query": "工程创新与工程伦理之间的关系是什么？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.5,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.5,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.5
+          }
+        },
+        {
+          "case_id": "C05",
+          "query": "功利主义和义务论在工程决策中的应用有何不同？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.1111,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C06",
+          "query": "为什么工程师需要具备跨学科的知识和视野？",
+          "category": "conceptual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.9197,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C07",
+          "query": "工程安全与经济效益之间如何平衡？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 3,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6667,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C08",
+          "query": "团队合作能力对工程师职业发展有什么影响？",
+          "category": "conceptual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.3333,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "P01",
+          "query": "华盛顿协议对工程教育有什么要求？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8503,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "P02",
+          "query": "工程师的伦理准则和行为准则有哪些？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "P03",
+          "query": "ISO 9001质量管理体系的基本要求是什么？",
+          "category": "precise_term",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.5,
+            "mrr": 0.5,
+            "ndcg_at_5": 0.6934,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "P04",
+          "query": "ABET认证对工程教育有什么要求？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "P05",
+          "query": "PDCA循环在工程质量管理中如何应用？",
+          "category": "precise_term",
+          "difficulty": "medium",
+          "num_results": 6,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.1667,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "P06",
+          "query": "《中华人民共和国工程师法》的主要规定有哪些？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.6,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.9469,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "V01",
+          "query": "工程师日常工作中应该注意什么？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 6,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "V02",
+          "query": "如何成为一名优秀的工程师？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 8,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "V03",
+          "query": "工程师面临的挑战有哪些？",
+          "category": "vague",
+          "difficulty": "medium",
+          "num_results": 6,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "V04",
+          "query": "工程这个行业的前景怎么样？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.75,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.75
+          }
+        },
+        {
+          "case_id": "V05",
+          "query": "学习工程师职业素养课程有什么意义？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 7,
+          "metrics": {
+            "recall": 0.75,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.25,
+            "combined_recall": 0.75
+          }
+        },
+        {
+          "case_id": "V06",
+          "query": "工程师和科学家有什么不同？",
+          "category": "vague",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        }
+      ]
+    },
+    "v2_rerank": {
+      "config": "v2_rerank",
+      "timestamp": "2026-03-24T07:49:13.703243+00:00",
+      "top_k": 10,
+      "num_cases": 30,
+      "overall": {
+        "recall": 0.5889,
+        "precision": 0.4394,
+        "mrr": 0.875,
+        "ndcg_at_5": 0.8777,
+        "keyword_recall": 0.5806,
+        "semantic_recall": 0.0805,
+        "combined_recall": 0.5889
+      },
+      "per_category": {
+        "factual": {
+          "recall": 0.5333,
+          "precision": 0.3272,
+          "mrr": 0.875,
+          "ndcg_at_5": 0.8981,
+          "keyword_recall": 0.5333,
+          "semantic_recall": 0.1,
+          "combined_recall": 0.5333
+        },
+        "conceptual": {
+          "recall": 0.6875,
+          "precision": 0.293,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.9813,
+          "keyword_recall": 0.6562,
+          "semantic_recall": 0.1458,
+          "combined_recall": 0.6875
+        },
+        "precise_term": {
+          "recall": 0.3333,
+          "precision": 0.2611,
+          "mrr": 0.5833,
+          "ndcg_at_5": 0.5833,
+          "keyword_recall": 0.3333,
+          "semantic_recall": 0.0,
+          "combined_recall": 0.3333
+        },
+        "vague": {
+          "recall": 0.8056,
+          "precision": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "keyword_recall": 0.8056,
+          "semantic_recall": 0.0417,
+          "combined_recall": 0.8056
+        }
+      },
+      "cases": [
+        {
+          "case_id": "F01",
+          "query": "什么是工程伦理？工程伦理的核心内涵是什么？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.9197,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F02",
+          "query": "工程师的职业素养包含哪些方面？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.3333,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "F03",
+          "query": "工程师在项目中如何进行风险管理？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.25,
+            "mrr": 0.25,
+            "ndcg_at_5": 0.4307,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "F04",
+          "query": "工程项目管理的基本流程是什么？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F05",
+          "query": "工程师如何处理利益冲突？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "F06",
+          "query": "工程安全的基本原则有哪些？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 2,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "F07",
+          "query": "工程师的终身学习包括哪些内容？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.3,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "F08",
+          "query": "什么是可持续发展理念？工程师如何践行？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.6,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F09",
+          "query": "工程师的社会责任体现在哪些方面？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F10",
+          "query": "工程质量管理的核心要素是什么？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 5,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2,
+            "mrr": 0.5,
+            "ndcg_at_5": 0.6309,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C01",
+          "query": "工程伦理与普通伦理有什么区别和联系？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.5,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C02",
+          "query": "职业道德和个人道德之间存在怎样的关系？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C03",
+          "query": "如何理解工程师的双重身份——技术专家和社会公民？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8503,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C04",
+          "query": "工程创新与工程伦理之间的关系是什么？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.5,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.5,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.5
+          }
+        },
+        {
+          "case_id": "C05",
+          "query": "功利主义和义务论在工程决策中的应用有何不同？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.1111,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C06",
+          "query": "为什么工程师需要具备跨学科的知识和视野？",
+          "category": "conceptual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C07",
+          "query": "工程安全与经济效益之间如何平衡？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 3,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6667,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C08",
+          "query": "团队合作能力对工程师职业发展有什么影响？",
+          "category": "conceptual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.3333,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "P01",
+          "query": "华盛顿协议对工程教育有什么要求？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2,
+            "mrr": 0.1667,
+            "ndcg_at_5": 0.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "P02",
+          "query": "工程师的伦理准则和行为准则有哪些？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "P03",
+          "query": "ISO 9001质量管理体系的基本要求是什么？",
+          "category": "precise_term",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "P04",
+          "query": "ABET认证对工程教育有什么要求？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "P05",
+          "query": "PDCA循环在工程质量管理中如何应用？",
+          "category": "precise_term",
+          "difficulty": "medium",
+          "num_results": 6,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.1667,
+            "mrr": 0.3333,
+            "ndcg_at_5": 0.5,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "P06",
+          "query": "《中华人民共和国工程师法》的主要规定有哪些？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.6,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "V01",
+          "query": "工程师日常工作中应该注意什么？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 6,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "V02",
+          "query": "如何成为一名优秀的工程师？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 8,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "V03",
+          "query": "工程师面临的挑战有哪些？",
+          "category": "vague",
+          "difficulty": "medium",
+          "num_results": 6,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "V04",
+          "query": "工程这个行业的前景怎么样？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.75,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.75
+          }
+        },
+        {
+          "case_id": "V05",
+          "query": "学习工程师职业素养课程有什么意义？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 7,
+          "metrics": {
+            "recall": 0.75,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.25,
+            "combined_recall": 0.75
+          }
+        },
+        {
+          "case_id": "V06",
+          "query": "工程师和科学家有什么不同？",
+          "category": "vague",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        }
+      ]
+    },
+    "v3_rewrite": {
+      "config": "v3_rewrite",
+      "timestamp": "2026-03-24T07:50:17.123024+00:00",
+      "top_k": 10,
+      "num_cases": 30,
+      "overall": {
+        "recall": 0.5889,
+        "precision": 0.4394,
+        "mrr": 0.875,
+        "ndcg_at_5": 0.8804,
+        "keyword_recall": 0.5806,
+        "semantic_recall": 0.0805,
+        "combined_recall": 0.5889
+      },
+      "per_category": {
+        "factual": {
+          "recall": 0.5333,
+          "precision": 0.3272,
+          "mrr": 0.875,
+          "ndcg_at_5": 0.9062,
+          "keyword_recall": 0.5333,
+          "semantic_recall": 0.1,
+          "combined_recall": 0.5333
+        },
+        "conceptual": {
+          "recall": 0.6875,
+          "precision": 0.293,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.9813,
+          "keyword_recall": 0.6562,
+          "semantic_recall": 0.1458,
+          "combined_recall": 0.6875
+        },
+        "precise_term": {
+          "recall": 0.3333,
+          "precision": 0.2611,
+          "mrr": 0.5833,
+          "ndcg_at_5": 0.5833,
+          "keyword_recall": 0.3333,
+          "semantic_recall": 0.0,
+          "combined_recall": 0.3333
+        },
+        "vague": {
+          "recall": 0.8056,
+          "precision": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "keyword_recall": 0.8056,
+          "semantic_recall": 0.0417,
+          "combined_recall": 0.8056
+        }
+      },
+      "cases": [
+        {
+          "case_id": "F01",
+          "query": "什么是工程伦理？工程伦理的核心内涵是什么？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F02",
+          "query": "工程师的职业素养包含哪些方面？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.3333,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "F03",
+          "query": "工程师在项目中如何进行风险管理？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.25,
+            "mrr": 0.25,
+            "ndcg_at_5": 0.4307,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "F04",
+          "query": "工程项目管理的基本流程是什么？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F05",
+          "query": "工程师如何处理利益冲突？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "F06",
+          "query": "工程安全的基本原则有哪些？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 2,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "F07",
+          "query": "工程师的终身学习包括哪些内容？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.3,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "F08",
+          "query": "什么是可持续发展理念？工程师如何践行？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.6,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F09",
+          "query": "工程师的社会责任体现在哪些方面？",
+          "category": "factual",
+          "difficulty": "easy",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "F10",
+          "query": "工程质量管理的核心要素是什么？",
+          "category": "factual",
+          "difficulty": "medium",
+          "num_results": 5,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2,
+            "mrr": 0.5,
+            "ndcg_at_5": 0.6309,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C01",
+          "query": "工程伦理与普通伦理有什么区别和联系？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.5,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C02",
+          "query": "职业道德和个人道德之间存在怎样的关系？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.3333,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C03",
+          "query": "如何理解工程师的双重身份——技术专家和社会公民？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 0.8503,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C04",
+          "query": "工程创新与工程伦理之间的关系是什么？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.5,
+            "precision": 0.2222,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.5,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.5
+          }
+        },
+        {
+          "case_id": "C05",
+          "query": "功利主义和义务论在工程决策中的应用有何不同？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 9,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.1111,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "C06",
+          "query": "为什么工程师需要具备跨学科的知识和视野？",
+          "category": "conceptual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.2,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C07",
+          "query": "工程安全与经济效益之间如何平衡？",
+          "category": "conceptual",
+          "difficulty": "hard",
+          "num_results": 3,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6667,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "C08",
+          "query": "团队合作能力对工程师职业发展有什么影响？",
+          "category": "conceptual",
+          "difficulty": "medium",
+          "num_results": 10,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.3333,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "P01",
+          "query": "华盛顿协议对工程教育有什么要求？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.2,
+            "mrr": 0.1667,
+            "ndcg_at_5": 0.0,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "P02",
+          "query": "工程师的伦理准则和行为准则有哪些？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.1,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "P03",
+          "query": "ISO 9001质量管理体系的基本要求是什么？",
+          "category": "precise_term",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.5,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "P04",
+          "query": "ABET认证对工程教育有什么要求？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 10,
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg_at_5": 0.0,
+            "keyword_recall": 0.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.0
+          }
+        },
+        {
+          "case_id": "P05",
+          "query": "PDCA循环在工程质量管理中如何应用？",
+          "category": "precise_term",
+          "difficulty": "medium",
+          "num_results": 6,
+          "metrics": {
+            "recall": 0.3333,
+            "precision": 0.1667,
+            "mrr": 0.3333,
+            "ndcg_at_5": 0.5,
+            "keyword_recall": 0.3333,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.3333
+          }
+        },
+        {
+          "case_id": "P06",
+          "query": "《中华人民共和国工程师法》的主要规定有哪些？",
+          "category": "precise_term",
+          "difficulty": "hard",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 0.6,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "V01",
+          "query": "工程师日常工作中应该注意什么？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 6,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "V02",
+          "query": "如何成为一名优秀的工程师？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 8,
+          "metrics": {
+            "recall": 1.0,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 1.0,
+            "semantic_recall": 0.0,
+            "combined_recall": 1.0
+          }
+        },
+        {
+          "case_id": "V03",
+          "query": "工程师面临的挑战有哪些？",
+          "category": "vague",
+          "difficulty": "medium",
+          "num_results": 6,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        },
+        {
+          "case_id": "V04",
+          "query": "工程这个行业的前景怎么样？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 5,
+          "metrics": {
+            "recall": 0.75,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.75
+          }
+        },
+        {
+          "case_id": "V05",
+          "query": "学习工程师职业素养课程有什么意义？",
+          "category": "vague",
+          "difficulty": "easy",
+          "num_results": 7,
+          "metrics": {
+            "recall": 0.75,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.75,
+            "semantic_recall": 0.25,
+            "combined_recall": 0.75
+          }
+        },
+        {
+          "case_id": "V06",
+          "query": "工程师和科学家有什么不同？",
+          "category": "vague",
+          "difficulty": "medium",
+          "num_results": 4,
+          "metrics": {
+            "recall": 0.6667,
+            "precision": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_5": 1.0,
+            "keyword_recall": 0.6667,
+            "semantic_recall": 0.0,
+            "combined_recall": 0.6667
+          }
+        }
+      ]
+    }
+  }
+}

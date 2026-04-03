@@ -1,0 +1,99 @@
+{
+  "eval_type": "grading",
+  "timestamp": "2026-03-24T11:05:41.773034+00:00",
+  "config": {},
+  "num_cases": 10,
+  "num_ok": 10,
+  "num_error": 0,
+  "overall": {
+    "mae": 4.5,
+    "max_diff": 13.0,
+    "within_5_points_rate": 0.6,
+    "two_pass_count": 0,
+    "two_pass_rate": 0.0,
+    "feedback_completeness": 0.0,
+    "sample_count": 10
+  },
+  "cases": [
+    {
+      "case_id": "grade_eval_001",
+      "status": "ok",
+      "ai_score": 70.0,
+      "expert_score": 72,
+      "diff": 2.0,
+      "within_5": true
+    },
+    {
+      "case_id": "grade_eval_002",
+      "status": "ok",
+      "ai_score": 65.0,
+      "expert_score": 78,
+      "diff": 13.0,
+      "within_5": false
+    },
+    {
+      "case_id": "grade_eval_003",
+      "status": "ok",
+      "ai_score": 45.0,
+      "expert_score": 45,
+      "diff": 0.0,
+      "within_5": true
+    },
+    {
+      "case_id": "grade_eval_004",
+      "status": "ok",
+      "ai_score": 95.0,
+      "expert_score": 88,
+      "diff": 7.0,
+      "within_5": false
+    },
+    {
+      "case_id": "grade_eval_005",
+      "status": "ok",
+      "ai_score": 85.0,
+      "expert_score": 82,
+      "diff": 3.0,
+      "within_5": true
+    },
+    {
+      "case_id": "grade_eval_006",
+      "status": "ok",
+      "ai_score": 20.0,
+      "expert_score": 30,
+      "diff": 10.0,
+      "within_5": false
+    },
+    {
+      "case_id": "grade_eval_007",
+      "status": "ok",
+      "ai_score": 85.0,
+      "expert_score": 85,
+      "diff": 0.0,
+      "within_5": true
+    },
+    {
+      "case_id": "grade_eval_008",
+      "status": "ok",
+      "ai_score": 78.0,
+      "expert_score": 75,
+      "diff": 3.0,
+      "within_5": true
+    },
+    {
+      "case_id": "grade_eval_009",
+      "status": "ok",
+      "ai_score": 90.0,
+      "expert_score": 90,
+      "diff": 0.0,
+      "within_5": true
+    },
+    {
+      "case_id": "grade_eval_010",
+      "status": "ok",
+      "ai_score": 75.0,
+      "expert_score": 68,
+      "diff": 7.0,
+      "within_5": false
+    }
+  ]
+}

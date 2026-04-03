@@ -1,0 +1,718 @@
+{
+  "eval_type": "teaching_plan",
+  "timestamp": "2026-03-24T11:49:02.247692+00:00",
+  "config": {
+    "with_reflection": false
+  },
+  "num_cases": 10,
+  "num_ok": 10,
+  "num_error": 0,
+  "overall": {
+    "avg_overall_score": 0.805
+  },
+  "per_dimension": {
+    "bloom_coverage": {
+      "avg_score": 0.975,
+      "pass_rate": 1.0
+    },
+    "time_allocation": {
+      "avg_score": 1.0,
+      "pass_rate": 1.0
+    },
+    "activity_diversity": {
+      "avg_score": 1.0,
+      "pass_rate": 1.0
+    },
+    "knowledge_coverage": {
+      "avg_score": 0.05,
+      "pass_rate": 0.0
+    },
+    "objective_activity_alignment": {
+      "avg_score": 1.0,
+      "pass_rate": 1.0
+    }
+  },
+  "cases": [
+    {
+      "case_id": "plan_eval_001",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "analyze",
+            "evaluate",
+            "understand"
+          ],
+          "higher_order_count": 2,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.33,
+          "max_allowed": 0.5,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "case_study",
+            "discussion",
+            "group_work",
+            "lecture",
+            "role_play"
+          ],
+          "count": 5,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_3464cec9",
+            "TP_37e78775"
+          ],
+          "covered": [
+            "TP_3464cec9"
+          ],
+          "missing": [
+            "TP_37e78775"
+          ],
+          "score": 0.5,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.9
+      }
+    },
+    {
+      "case_id": "plan_eval_002",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "analyze",
+            "apply",
+            "understand"
+          ],
+          "higher_order_count": 2,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.28,
+          "max_allowed": 0.5,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "case_study",
+            "discussion",
+            "group_work",
+            "lecture"
+          ],
+          "count": 4,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_04e97e30",
+            "TP_23908ad1"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_04e97e30",
+            "TP_23908ad1"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.8
+      }
+    },
+    {
+      "case_id": "plan_eval_003",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "apply",
+            "create",
+            "evaluate"
+          ],
+          "higher_order_count": 3,
+          "min_expected": 4,
+          "score": 0.75,
+          "pass": false
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.23,
+          "max_allowed": 0.35,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "discussion",
+            "group_work",
+            "lecture"
+          ],
+          "count": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_30a630ec",
+            "TP_3edf9287",
+            "TP_fa3bbff6"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_30a630ec",
+            "TP_3edf9287",
+            "TP_fa3bbff6"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.75
+      }
+    },
+    {
+      "case_id": "plan_eval_004",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "evaluate",
+            "remember",
+            "understand"
+          ],
+          "higher_order_count": 1,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.28,
+          "max_allowed": 0.5,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "case_study",
+            "discussion",
+            "group_work",
+            "lecture"
+          ],
+          "count": 4,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_bd569681",
+            "TP_e224f417"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_bd569681",
+            "TP_e224f417"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.8
+      }
+    },
+    {
+      "case_id": "plan_eval_005",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "analyze",
+            "evaluate",
+            "understand"
+          ],
+          "higher_order_count": 2,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.22,
+          "max_allowed": 0.5,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "discussion",
+            "group_work",
+            "lecture",
+            "practice"
+          ],
+          "count": 4,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_dd809055"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_dd809055"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.8
+      }
+    },
+    {
+      "case_id": "plan_eval_006",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "analyze",
+            "evaluate",
+            "understand"
+          ],
+          "higher_order_count": 2,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.22,
+          "max_allowed": 0.45,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "case_study",
+            "discussion",
+            "group_work",
+            "inquiry"
+          ],
+          "count": 4,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_f38f860f"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_f38f860f"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.8
+      }
+    },
+    {
+      "case_id": "plan_eval_007",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "analyze",
+            "apply",
+            "evaluate",
+            "understand"
+          ],
+          "higher_order_count": 3,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.33,
+          "max_allowed": 0.5,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "discussion",
+            "group_work",
+            "lecture",
+            "practice"
+          ],
+          "count": 4,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_3779dad6"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_3779dad6"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.8
+      }
+    },
+    {
+      "case_id": "plan_eval_008",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "apply",
+            "evaluate",
+            "understand"
+          ],
+          "higher_order_count": 2,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.39,
+          "max_allowed": 0.5,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "discussion",
+            "group_work",
+            "lecture"
+          ],
+          "count": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_e7ba3f60"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_e7ba3f60"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.8
+      }
+    },
+    {
+      "case_id": "plan_eval_009",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "analyze",
+            "apply",
+            "evaluate",
+            "understand"
+          ],
+          "higher_order_count": 3,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.22,
+          "max_allowed": 0.45,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "case_study",
+            "group_work",
+            "lecture",
+            "practice"
+          ],
+          "count": 4,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_63d576ee"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_63d576ee"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.8
+      }
+    },
+    {
+      "case_id": "plan_eval_010",
+      "status": "ok",
+      "results": {
+        "bloom_coverage": {
+          "levels_found": [
+            "apply",
+            "evaluate",
+            "understand"
+          ],
+          "higher_order_count": 2,
+          "min_expected": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "time_allocation": {
+          "lecture_ratio": 0.5,
+          "max_allowed": 0.5,
+          "score": 1.0,
+          "pass": true
+        },
+        "activity_diversity": {
+          "methods_found": [
+            "discussion",
+            "group_work",
+            "lecture"
+          ],
+          "count": 3,
+          "score": 1.0,
+          "pass": true
+        },
+        "knowledge_coverage": {
+          "required": [
+            "TP_3f8dcf0e"
+          ],
+          "covered": [],
+          "missing": [
+            "TP_3f8dcf0e"
+          ],
+          "score": 0.0,
+          "pass": false
+        },
+        "objective_activity_alignment": {
+          "objective_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "activity_topics": [
+            "TP004",
+            "TP005"
+          ],
+          "score": 1.0,
+          "pass": true
+        },
+        "few_shot_used": {
+          "used": false,
+          "score": 0.5
+        },
+        "source_attribution": {
+          "total_refs": 0,
+          "verified_refs": 0,
+          "score": 0
+        },
+        "overall_score": 0.8
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "message": "嗯",
+    "intent": "chat",
+    "confidence": 0.2,
+    "params": {
+      "chapter": null,
+      "detail": "模糊请求"
+    },
+    "expected": "clarify or chat (ambiguous)"
+  },
+  {
+    "message": "看看",
+    "intent": "chat",
+    "confidence": 0.3,
+    "params": {
+      "chapter": null,
+      "detail": "模糊请求"
+    },
+    "expected": "clarify or chat (ambiguous)"
+  },
+  {
+    "message": "帮我生成工程伦理第三讲的教案",
+    "intent": "lesson_plan",
+    "confidence": 0.95,
+    "params": {
+      "chapter": "工程伦理",
+      "detail": "第三讲教案"
+    },
+    "expected": "lesson_plan (high confidence)"
+  }
+]
